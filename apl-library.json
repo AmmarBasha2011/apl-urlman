@@ -1,0 +1,20 @@
+{
+  "name": "urlman",
+  "package": "urlman",
+  "version": "1.0.0",
+  "title": "مكتبة urlman — مكتبة urlman للغة APL للغة APL",
+  "description": "مكتبة urlman للغة APL. كلمات عربية للغة APL تلف حزمة urlman.",
+  "entry": "urlman_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urlman"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urlman"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urlman"
+}
