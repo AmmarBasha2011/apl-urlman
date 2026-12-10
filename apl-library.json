@@ -3,7 +3,7 @@
  "package": "urlman",
  "version": "1.0.0",
  "title": "مكتبة urlman للغة APL",
- "description": "مكتبة urlman للغة APL. كلمات عربية للغة APL تلف حزمة urlman.",
+ "description": "توليد روابط دجانغو بسهولة بأسماء عربية: الأنماط والحقول.",
  "entry": "urlman_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
